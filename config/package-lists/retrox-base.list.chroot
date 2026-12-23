@@ -1,0 +1,35 @@
+# Minimal RETROX OS Phase 1 package selection
+# Keep the ISO lean. Gaming runtimes are installed post-install in later phases.
+live-boot
+live-config
+live-config-systemd
+systemd-sysv
+xfce4
+xfce4-terminal
+thunar
+mousepad
+firefox-esr
+network-manager
+network-manager-gnome
+sudo
+curl
+wget
+ca-certificates
+firmware-linux
+firmware-linux-nonfree
+firmware-misc-nonfree
+alsa-utils
+pavucontrol
+gvfs
+gvfs-backends
+udisks2
+policykit-1
+dbus-x11
+xorg
+xserver-xorg-video-all
+xserver-xorg-input-all
+lightdm
+lightdm-gtk-greeter
+fonts-dejavu
+file-roller
+xfce4-screenshooter
